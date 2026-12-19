@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.4.5](https://github.com/opzkit/terraform-aws-k8s/compare/v1.4.4...v1.4.5) (2026-12-19)
+
+
+### Miscellaneous Chores
+
+* **deps:** update dependency unboundsoftware/default-request-adder to v1.6.15 ([#401](https://github.com/opzkit/terraform-aws-k8s/issues/401)) ([3c87cfd](https://github.com/opzkit/terraform-aws-k8s/commit/3c87cfd8de7179ed9d9b48774ea28eef539bf9f9))
+* **deps:** update googleapis/release-please-action digest to 551209b ([#400](https://github.com/opzkit/terraform-aws-k8s/issues/400)) ([ff2c345](https://github.com/opzkit/terraform-aws-k8s/commit/ff2c345ee41fe4c8bd76279253dcda78df856d48))
+* **deps:** update googleapis/release-please-action digest to 668c1de ([#395](https://github.com/opzkit/terraform-aws-k8s/issues/395)) ([56262cf](https://github.com/opzkit/terraform-aws-k8s/commit/56262cf21a78a35eaff4861528f94c22b89e7f3a))
+* **deps:** update pre-commit hook antonbabenko/pre-commit-terraform to v1.110.0 ([#397](https://github.com/opzkit/terraform-aws-k8s/issues/397)) ([e04632e](https://github.com/opzkit/terraform-aws-k8s/commit/e04632e228b9292943ca6f1bc35c0fedbde6af90))
+* **deps:** update pre-commit hook renovatebot/pre-commit-hooks to v44.264.1 ([#398](https://github.com/opzkit/terraform-aws-k8s/issues/398)) ([0d845a3](https://github.com/opzkit/terraform-aws-k8s/commit/0d845a3cafd21f734949b201f55cc53ba99be836))
+* **deps:** update pre-commit hook renovatebot/pre-commit-hooks to v45 ([#399](https://github.com/opzkit/terraform-aws-k8s/issues/399)) ([a81e303](https://github.com/opzkit/terraform-aws-k8s/commit/a81e303644f2374e8cf525e574c1c910c719cb28))
+* **deps:** update terraform github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller to v0.1.14 ([#402](https://github.com/opzkit/terraform-aws-k8s/issues/402)) ([5a4a761](https://github.com/opzkit/terraform-aws-k8s/commit/5a4a761befc2a69592b4dd9ee018bdc324d0e16a))
+
 ## [1.4.4](https://github.com/opzkit/terraform-aws-k8s/compare/v1.4.3...v1.4.4) (2026-12-11)
 
 
